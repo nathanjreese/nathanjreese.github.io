@@ -378,7 +378,7 @@
           "Summary": "Rinus VeeKay moves to Juncos Holling Racing in 2026, his 3rd different team in 3 years. Veekay has consistently outperformed expectations on smaller teams and hopes to get Juncos their first win in 2026. If the young Dutchman can impress in a Juncos car, he could finally be in for a better ride in 2027.",
           "picnum": new URL('@/assets/Numbers/76Number.png', import.meta.url),
           "biopic": new URL('@/assets/Drivers/RinusVeekayProfileBlur.jpeg', import.meta.url),
-          "teampic": new URL('@/assets/Teams/JuncosHollinger.png', import.meta.url),
+          "teampic": new URL('@/assets/Teams/Hollinger.png', import.meta.url),
           "picref": "Photo credit: Nathan Reese | St Pete 2024",
           "Profile": "https://www.indycar.com/Series/IndyCar-Series/Rinus-VeeKay",
           "Twitter": "https://www.twitter.com/RinusVeeKay",
@@ -554,7 +554,7 @@
           "Facebook": "https://www.facebook.com/_LouisFoster",
           "Twitch": "https://www.twitch.tv/_LouisFoster",
           "Youtube":"",
-          "Shop": "https://www.juncoshollinger.com/shop/"
+          "Shop": "https://www.Hollinger.com/shop/"
         },
         {
           "Name": "Sting Ray Robb",
@@ -569,7 +569,7 @@
           "Summary": "Sting Ray Robb had another tough season in 2025, but did get a top 10 finish at Long Beach. The young American driver has yet to find his footing in IndyCar, but gets a chance to come back with the same team for the first time in his career. Sting Ray enteres 2026 with optimism that he can finally quiet his critics and show that he belongs in the series.",
           "picnum": new URL('@/assets/Numbers/77Number.png', import.meta.url),
           "biopic": new URL('@/assets/Drivers/StingRayRobbProfileBlur.jpeg', import.meta.url),
-          "teampic": new URL('@/assets/Teams/JuncosHollinger.png', import.meta.url),
+          "teampic": new URL('@/assets/Teams/Hollinger.png', import.meta.url),
           "picref": "Photo credit: Nathan Reese | World Wide Technology Raceway 2024",
           "Profile": "https://www.indycar.com/Series/IndyCar-Series/Sting-Ray-Robb",
           "Twitter": "https://www.twitter.com/sting_ray_robb",
@@ -689,7 +689,7 @@
         //   "Summary": "Conor Daly will drive for Juncos Hollinger Racing in 2025 after filling in for the team last year to help secure a top 22 position in the standings and the team he won a Star Mazda championship with way back in 2010. The popular Hoosier has become one the most vocal proponents of IndyCar, using his Speed Street podcast as his platform. Daly, a native Hoosier, is coming off 3 top 10 finishes and a lot of laps led the last 4 years at the Indy 500..",
         //   "picnum": new URL('@/assets/Numbers/76Number.png', import.meta.url),
         //   "biopic": new URL('@/assets/Drivers/ConorDalyProfileBlur.jpeg', import.meta.url),
-        //   "teampic": new URL('@/assets/Teams/JuncosHollinger.png', import.meta.url),
+        //   "teampic": new URL('@/assets/Teams/Hollinger.png', import.meta.url),
         //   "picref": "Photo credit: Nathan Reese | World Wide Technology Raceway 2024",
         //   "Profile": "https://www.indycar.com/Series/IndyCar-Series/Romain-Grosjean",
         //   "Twitter": "https://www.twitter.com/RGrosjean",
@@ -721,7 +721,7 @@
         //   "Facebook": "https://www.facebook.com/Callumilottracing",
         //   "Twitch": "https://www.twitch.tv/callum_ilott",
         //   "Youtube":"",
-        //   "Shop": "https://www.juncoshollinger.com/shop/"
+        //   "Shop": "https://www.Hollinger.com/shop/"
         // },
         // {
         //   "Name": "Robert Shwartzman",
@@ -744,7 +744,7 @@
         //   "Facebook": "https://www.facebook.com/Callumilottracing",
         //   "Twitch": "https://www.twitch.tv/callum_ilott",
         //   "Youtube":"",
-        //   "Shop": "https://www.juncoshollinger.com/shop/"
+        //   "Shop": "https://www.Hollinger.com/shop/"
         // },
         //  {
         //   "Name": "Devlin DeFrancesco",
@@ -830,7 +830,7 @@
         //   "Summary": "After an impressive start in 2023, Grosjean looked like a legit threat to contend for a title. Several potential wins ended in crashes for Grosjean and the season went south. The former F1 star moves over to Juncos Hollinger in 2024 where he'll once again be thrown into an underdog role. Can Romain be the driver to finally put Juncos in IndyCar victory lane? Whatever the result, this will be one of the fun stories to watch in 2024.",
         //   "picnum": new URL('@/assets/Numbers/77Number.png', import.meta.url),
         //   "biopic": new URL('@/assets/Drivers/RomainGrosjeanProfile.jpeg', import.meta.url),
-        //   "teampic": new URL('@/assets/Teams/JuncosHollinger.png', import.meta.url),
+        //   "teampic": new URL('@/assets/Teams/Hollinger.png', import.meta.url),
         //   "picref": "Photo credit: Chris Jones | Indycar.com",
         //   "Profile": "https://www.indycar.com/Series/IndyCar-Series/Romain-Grosjean",
         //   "Twitter": "https://www.twitter.com/RGrosjean",
@@ -854,7 +854,7 @@
         //   "Summary": "Canapino surprised a lot of people jumping into an open wheel car from Argentinan touring cars and staying relatively competitive with the rest of the field. He will be joined in 2024 at Juncos by Romain Grosjean, who will bring a lot of experience to the team. But after some team drama in 2023 for both drivers, everyone will be watching if the teammates get together on track.",
         //   "picnum": new URL('@/assets/Numbers/CanapinoNumber.png', import.meta.url),
         //   "biopic": new URL('@/assets/Drivers/AgustinCanapinoProfile.jpeg', import.meta.url),
-        //   "teampic": new URL('@/assets/Teams/JuncosHollinger.png', import.meta.url),
+        //   "teampic": new URL('@/assets/Teams/Hollinger.png', import.meta.url),
         //   "picref": "Photo credit: Nathan Reese | St Pete 2024",
         //   "Profile": "https://www.indycar.com/Series/IndyCar-Series/Agustin-Canapino",
         //   "Twitter": "https://www.twitter.com/AgustinCanapino",
@@ -863,7 +863,7 @@
         //   "TikTok": "https://www.tiktok.com/@agustincanapinooficial",
         //   "Twitch": "https://www.twitch.tv/agustincanapino",
         //   "Youtube":"",
-        //   "Shop": "https://www.juncoshollinger.com/shop/"
+        //   "Shop": "https://www.Hollinger.com/shop/"
         // },
         // {
         //   "Name": "Ed Carpenter",

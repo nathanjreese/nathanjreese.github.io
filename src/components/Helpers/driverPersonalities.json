@@ -427,7 +427,7 @@
     "Summary": "Ilott showed a lot of promise in his first full-time IndyCar season. As the only single car team, Juncos Hollinger Racing struggled at times but scored a couple of top tens in 2022. Ilott should get some help with Juncos adding a 2nd car in 2023.",
     "picnum": "IlotNumber.png",
     "biopic": "@/assets/Drivers/CallumIlott.jpeg",
-    "teampic": "JuncosHollinger.png",
+    "teampic": "Hollinger.png",
     "picref": "Photo credit: Joe Skibinski | Indycar.com",
     "Profile": "https://www.indycar.com/Series/IndyCar-Series/Callum-Ilott",
     "Twitter": "https://www.twitter.com/Callum_Ilott",
@@ -435,7 +435,7 @@
     "Facebook": "https://www.facebook.com/Callumilottracing",
     "Twitch": "https://www.twitch.tv/callum_ilott",
     "Youtube":"",
-    "Shop": "https://www.juncoshollinger.com/shop/"
+    "Shop": "https://www.Hollinger.com/shop/"
   },
   {
     "Name": "Jack Harvey",
@@ -657,7 +657,7 @@
     "Summary": "A relatively unkown among open wheel fans, Agustín Canapino comes from an impressive Touring Cars background where he won multiple championships. He joins fellow Argentinian, Ricardo Juncos, at Juncos Hollinger Racing for the 2023 season where he will battle for 'Rookie of the Year' with an entire country behind him..",
     "picnum": "CanapinoNumber.png",
     "biopic": "@/assets/Drivers/AgustinCanapino.jpeg",
-    "teampic": "JuncosHollinger.png",
+    "teampic": "Hollinger.png",
     "picref": "Photo credit: Chris Owens | Indycar.com",
     "Profile": "https://www.indycar.com/Series/IndyCar-Series/Agustin-Canapino",
     "Twitter": "https://www.twitter.com/AgustinCanapino",
@@ -665,6 +665,6 @@
     "Facebook": "https://www.facebook.com/AgustinCanapinoSitioOficial",
     "Twitch": "https://www.twitch.tv/agustincanapino",
     "Youtube":"",
-    "Shop": "https://www.juncoshollinger.com/shop/"
+    "Shop": "https://www.Hollinger.com/shop/"
   }
 ]

@@ -17,7 +17,7 @@
     },
     {
       "number": 4,
-      "name": "Caio Collet",
+      "name": "Josh Pierson",
       "team": "AJ Foyt Racing",
       "frequency": "463.0125",
       "secondary": "465.0375",
@@ -33,7 +33,7 @@
     },
     {
       "number": 6,
-      "name": "Nolan Siegel",
+      "name": "Scott Dixon",
       "team": "Arrow McLaren",
       "frequency": "460.6625",
       "secondary": "463.8375",
@@ -41,7 +41,7 @@
     },
     {
       "number": 7,
-      "name": "Christian Lundgaard",
+      "name": "Felix Rosenqvist",
       "team": "Arrow McLaren",
       "frequency": "460.7625",
       "secondary": "459.7750",
@@ -57,7 +57,7 @@
     },
     {
       "number": 9,
-      "name": "Scott Dixon",
+      "name": "Christian Lundgaard",
       "team": "Chip Ganassi Racing",
       "frequency": "456.6500",
       "secondary": "461.1875",
@@ -81,7 +81,7 @@
     },
     {
       "number": 14,
-      "name": "Santino Ferrucci",
+      "name": "Dennis Hauger",
       "team": "AJ Foyt Racing",
       "frequency": "467.0750",
       "secondary": "458.9125",
@@ -97,7 +97,7 @@
     },
     {
       "number": 18,
-      "name": "Romain Grosjean",
+      "name": "Alex Dunne",
       "team": "Dale Coyne Racing",
       "frequency": "467.2000",
       "secondary": "469.9375",
@@ -105,7 +105,7 @@
     },
     {
       "number": 19,
-      "name": "Dennis Hauger",
+      "name": "Nikita Johnson",
       "team": "Dale Coyne Racing",
       "frequency": "463.6000",
       "secondary": "464.9375",
@@ -125,6 +125,14 @@
       "team": "Ed Carpenter Racing",
       "frequency": "469.9250",
       "secondary": "465.9625",
+      "series": "IndyCar"
+    },
+    {
+      "number": 24,
+      "name": "Conor Daly",
+      "team": "Dreyer Reinbold Racing",
+      "frequency": "453.3750",
+      "secondary": "-",
       "series": "IndyCar"
     },
     {
@@ -160,25 +168,17 @@
       "series": "IndyCar"
     },
     {
-      "number": 47,
-      "name": "Mick Schumacher",
-      "team": "Rahal Letterman Lanigan",
-      "frequency": "468.2625",
-      "secondary": "469.2625",
-      "series": "IndyCar"
-    },
-    {
       "number": 60,
-      "name": "Felix Rosenqvist",
-      "team": "Meyer Shank Racing",
+      "name": "Marcus Armstrong",
+      "team": "Meyer Shank Racing ENVE",
       "frequency": "461.0750",
       "secondary": "454.5000",
       "series": "IndyCar"
     },
     {
       "number": 66,
-      "name": "Marcus Armstrong",
-      "team": "Meyer Shank Racing",
+      "name": "Mick Schumacher",
+      "team": "Meyer Shank Racing ENVE",
       "frequency": "452.8000",
       "secondary": "461.7250",
       "series": "IndyCar"
@@ -186,15 +186,15 @@
     {
       "number": 76,
       "name": "Rinus VeeKay",
-      "team": "Juncos Hollinger Racing",
+      "team": "Hollinger Racing",
       "frequency": "458.1000",
       "secondary": "455.1500",
       "series": "IndyCar"
     },
     {
       "number": 77,
-      "name": "Sting Ray Robb",
-      "team": "Juncos Hollinger Racing",
+      "name": "Nolan Siegel",
+      "team": "Hollinger Racing",
       "frequency": "459.6500",
       "secondary": "454.6500",
       "series": "IndyCar"
