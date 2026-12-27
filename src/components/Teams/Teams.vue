@@ -1,7 +1,7 @@
 <template>
   <div class="main-teams">
     <title-page
-      title-text="2025 Teams"
+      title-text="2027 Teams"
       />
       <div class="blue-container">
       <div :class="{allteams: !isMobile, allteamsmobile: isMobile}" v-if="!isTeamShown">
@@ -183,7 +183,7 @@ export default {
         {id: '9', name: "Christian Lundgaard", team: 'ganassi', statusmobile: 'Fulltime', status: 'Fulltime - 24th year with CGR', color: '#084c8d', color2: "#fc7406", wins: 3, podiums: 16, champs: 0, poles: 4, pic: new URL('@/assets/TeamDrivers/ChristianLundgaard.png', import.meta.url), flag: new URL('@/assets/Flags/Denmark.png', import.meta.url)},
         {id: '10', name: "Alex Palou", team: 'ganassi', statusmobile: 'Fulltime', status: 'Fulltime - 5th year with CGR', color: '#ffcb01', color2: "#dc1433", wins: 25, podiums: 51, champs: 5, poles: 20, pic: new URL('@/assets/TeamDrivers/AlexPalou.png', import.meta.url), flag: new URL('@/assets/Flags/Spain.png', import.meta.url)},
         {id: '12', name: "David Malukas", team: 'penske', statusmobile: 'Fulltime', status: 'Fulltime - Finished 2024 with MSR', color: '#ffe303', color2: "black", wins: 0, podiums: 9, champs: 0, poles: 1, pic: new URL('@/assets/TeamDrivers/DavidMalukas.png', import.meta.url), flag: new URL('@/assets/Flags/UnitedStates.png', import.meta.url)},
-        {id: '14', name: "Dennis Hauger", team: 'foyt', statusmobile: 'Fulltime', status: 'Fulltime - 3rd year with Foyt', color: '#fe0100', color2: "black", wins: 0, podiums: 1, champs: 0, poles: 1, pic: new URL('@/assets/TeamDrivers/DennisHauger.png', import.meta.url), flag: new URL('@/assets/Flags/Denmark.png', import.meta.url)},
+        {id: '14', name: "Dennis Hauger", team: 'foyt', statusmobile: 'Fulltime', status: 'Fulltime - 3rd year with Foyt', color: '#fe0100', color2: "black", wins: 0, podiums: 1, champs: 0, poles: 1, pic: new URL('@/assets/TeamDrivers/DennisHauger.png', import.meta.url), flag: new URL('@/assets/Flags/Norway.png', import.meta.url)},
         {id: '15', name: "Graham Rahal", team: 'rahal', statusmobile: 'Fulltime', status: 'Fulltime - 13th year with RLL', color: '#1e4393', color2: "black", wins: 6, podiums: 36, champs: 0, poles: 5, pic: new URL('@/assets/TeamDrivers/GrahamRahal.png', import.meta.url), flag: new URL('@/assets/Flags/UnitedStates.png', import.meta.url)},
         {id: '18', name: "Alex Dunne  (R)", team: 'coyne', statusmobile: 'Fulltime', status: 'Fulltime - IndyNXT runner-up in 2024', color: '#cf171f', color2: "black", wins: 0, podiums: 0, champs: 0, poles: 0, pic: new URL('@/assets/TeamDrivers/AlexDunne.png', import.meta.url), flag: new URL('@/assets/Flags/Ireland.png', import.meta.url)},
         {id: '19', name: "Nikita Johnson  (R)", team: 'coyne', statusmobile: 'Fulltime', status: 'Fulltime - 6th year with RLL', color: '#2f589f', color2: "black", wins: 0, podiums: 0, champs: 0, poles: 0, pic: new URL('@/assets/TeamDrivers/NikitaJohnson.png', import.meta.url), flag: new URL('@/assets/Flags/UnitedStates.png', import.meta.url)},
@@ -234,7 +234,7 @@ export default {
       { name:'foyt', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'A.J. Foyt Racing', teampic: new URL('@/assets/Teams/AJFoytRacing.png', import.meta.url)},
       { name:'hollinger', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'Hollinger Racing', teampic: new URL('@/assets/Teams/Hollinger.png', import.meta.url)},
       //{ name:'prema', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'Prema Racing', teampic: new URL('@/assets/Teams/PremaRacing.png', import.meta.url)},
-      { name:'drr', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'Dreyer Reinbold', teampic: new URL('@/assets/Teams/DreyerReinboldRacing.png', import.meta.url)},
+      { name:'drr', manuf: new URL('@/assets/Teams/Honda.png', import.meta.url), size: 2, title: 'Dreyer Reinbold', teampic: new URL('@/assets/Teams/DreyerReinboldRacing.png', import.meta.url)},
       ],
     }
   },

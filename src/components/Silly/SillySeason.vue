@@ -184,7 +184,7 @@ export default {
         { id: 19, name: "Sting Ray Robb", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/StingRayRobb.jpeg", import.meta.url) },
         { id: 20, name: "Kyffin Simpson", original: "ganassi", team: "ganassi", pic: new URL("@/assets/SillyPhotos/KyffinSimpson.jpeg", import.meta.url) },
         { id: 21, name: "Conor Daly", original: "dreyer", team: "dreyer", pic: new URL("@/assets/SillyPhotos/ConorDaly.jpeg", import.meta.url) },
-        { id: 22, name: "Nolan Siegel", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/NolanSiegel.jpeg", import.meta.url) },
+        { id: 22, name: "Nolan Siegel", original: "hollinger", team: "hollinger", pic: new URL("@/assets/SillyPhotos/NolanSiegel.jpeg", import.meta.url) },
         { id: 23, name: "Callum Ilott", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/CallumIlott.jpeg", import.meta.url) },
         { id: 24, name: "Jacob Abel", original: "na", team: "na", pic: new URL("@/assets/SillyPhotos/JacobAbel.jpeg", import.meta.url) },
         { id: 25, name: "Devlin DeFrancesco", original: "na", team: "na", pic: new URL("@/assets/SillyPhotos/DevlinDeFrancesco.jpeg", import.meta.url) },
@@ -199,12 +199,12 @@ export default {
         { id: 35, name: "Yuki Tsunoda", original: "na", team: "na", pic: new URL("@/assets/SillyPhotos/YukiTsunoda.jpeg", import.meta.url) },
         { id: 36, name: "Pietro Fittipaldi", original: "na", team: "na", pic: new URL("@/assets/SillyPhotos/PietroFittipaldi.jpeg", import.meta.url) },
         { id: 38, name: "Tymek Kucharczyk", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/TymekKucharczyk.jpeg", import.meta.url) },
-        { id: 39, name: "Zane Maloney", original: "na", team: "na", pic: new URL("@/assets/SillyPhotos/ZaneMaloney.jpeg", import.meta.url) },
+        { id: 39, name: "Alex Dunne", original: "coyne", team: "coyne", pic: new URL("@/assets/SillyPhotos/AlexDunne.jpeg", import.meta.url) },
         { id: 41, name: "Allesandro de Tullio", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/AllesandrodeTullio.jpeg", import.meta.url) },
         { id: 44, name: "Enzo Fittipaldi", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/EnzoFittpaldi.jpeg", import.meta.url) },
         { id: 45, name: "Mick Schumacher", original: "msr", team: "msr", pic: new URL("@/assets/SillyPhotos/MickSchumacher.jpeg", import.meta.url) },
-        { id: 47, name: "Nikita Johnson", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/NikitaJohnson.jpeg", import.meta.url) },
-        { id: 48, name: "Leonardo Fornaroli", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/LeonardoFornaroli.jpeg", import.meta.url) },
+        { id: 47, name: "Nikita Johnson", original: "coyne", team: "coyne", pic: new URL("@/assets/SillyPhotos/NikitaJohnson.jpeg", import.meta.url) },
+        { id: 48, name: "Josh Pierson", original: "foyt", team: "foyt", pic: new URL("@/assets/SillyPhotos/JoshPierson.jpeg", import.meta.url) },
         { id: 49, name: "Sebastian Montoya", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/SebastianMontoya.jpeg", import.meta.url) },
         { id: 50, name: "Kakunoshin Ohta", original: "fa", team: "fa", pic: new URL("@/assets/SillyPhotos/KakunoshinOhta.jpeg", import.meta.url) },
 
@@ -565,7 +565,7 @@ export default {
   gap: 7px;
   padding: 5px 7px;
   border-radius: 10px;
-  border: 1px solid #d5e1f8;
+  border: 1px solid #244a8f;
   background: #fbfdff;
   cursor: grab;
 }
@@ -576,7 +576,7 @@ export default {
 
 .driver-chip.empty-slot {
   cursor: pointer;
-  background: #f6f8fd;
+  background: #fdf6f6;
   border-style: dashed;
 }
 
@@ -601,7 +601,7 @@ export default {
 .driver-photo {
   width: 40px;
   height: 40px;
-  border-radius: 50%;
+  border-radius: 20%;
   object-fit: cover;
   border: 1px solid #c7d7f4;
 }
