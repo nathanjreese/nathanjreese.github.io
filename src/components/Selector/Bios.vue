@@ -55,7 +55,7 @@
               <template v-slot:default>
                 <tbody>
                     <tr>
-                    <td class="table-key-desktop">2025 Finish:</td><td class="table-value-desktop">{{ driverInfo["2025 Finish"] }}</td>
+                    <td class="table-key-desktop">2026 Finish:</td><td class="table-value-desktop">{{ driverInfo["2026 Finish"] }}</td>
                     </tr>
                     <tr>
                     <td class="table-key-desktop">Team:</td><td class="table-value-desktop">{{ driverInfo["Team"] }}</td>
@@ -156,7 +156,7 @@
               <template v-slot:default>
                 <tbody>
                     <tr>
-                    <td class="table-key-mobile">2024:</td><td class="table-value-mobile">{{ driverInfo["2024 Finish"] }}</td>
+                    <td class="table-key-mobile">2026 Finish:</td><td class="table-value-mobile">{{ driverInfo["2026"] }}</td>
                     </tr>
                     <tr>
                     <td class="table-key-mobile">Team:</td><td class="table-value-mobile">{{ driverInfo["Team"] }}</td>
