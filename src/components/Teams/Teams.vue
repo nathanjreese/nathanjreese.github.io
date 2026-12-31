@@ -232,7 +232,7 @@ export default {
       { name:'coyne', manuf: new URL('@/assets/Teams/Honda.png', import.meta.url), size: 2, title: 'Dale Coyne Racing', teampic: new URL('@/assets/Teams/DaleCoyneRacing.png', import.meta.url)},
       { name:'msr', manuf: new URL('@/assets/Teams/Honda.png', import.meta.url), size: 2, title: 'Meyer Shank Racing ENVE', teampic: new URL('@/assets/Teams/MeyerShankRacing.png', import.meta.url)},
       { name:'foyt', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'A.J. Foyt Racing', teampic: new URL('@/assets/Teams/AJFoytRacing.png', import.meta.url)},
-      { name:'hollinger', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'Hollinger Racing', teampic: new URL('@/assets/Teams/Hollinger.png', import.meta.url)},
+      { name:'hollinger', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'Hollinger Motorsport', teampic: new URL('@/assets/Teams/Hollinger.png', import.meta.url)},
       //{ name:'prema', manuf: new URL('@/assets/Teams/Chevy.png', import.meta.url), size: 2, title: 'Prema Racing', teampic: new URL('@/assets/Teams/PremaRacing.png', import.meta.url)},
       { name:'drr', manuf: new URL('@/assets/Teams/Honda.png', import.meta.url), size: 2, title: 'Dreyer Reinbold', teampic: new URL('@/assets/Teams/DreyerReinboldRacing.png', import.meta.url)},
       ],
